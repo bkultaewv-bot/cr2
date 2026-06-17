@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.container{
+    width:1200px;
+    max-width:95%;
+    margin:auto;
+}
+
+.header{
+    height:84px;
+    display:flex;
+    align-items:center;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    height:28px;
+}
+
+nav{
+    display:flex;
+    gap:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#18191F;
+    font-size:14px;
+}
+
+.btn{
+    background:#4CAF4F;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.hero{
+    background:#F5F7FA;
+    padding:80px 0;
+}
+
+.slide{
+    display:none;
+}
+
+.slide.active{
+    display:block;
+}
+
+.hero-content{
+    width:1200px;
+    max-width:95%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hero-text h1{
+    font-size:64px;
+    line-height:76px;
+    color:#4D4D4D;
+}
+
+.hero-text span{
+    color:#4CAF4F;
+}
+
+.hero-text p{
+    margin-top:16px;
+    color:#717171;
+}
+
+.hero-text button{
+    margin-top:30px;
+}
+
+.hero-image img{
+    width:400px;
+}
+
+.dots{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:40px;
+}
+
+.dot{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#B8DCB9;
+    cursor:pointer;
+}
+
+.dot.active{
+    background:#4CAF4F;
+}
+
+.stats{
+    background:#F5F7FA;
+    padding:70px 0;
+}
+
+.stats-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.stats-left h2{
+    font-size:36px;
+    color:#4D4D4D;
+}
+
+.stats-left span{
+    color:#4CAF4F;
+}
+
+.stats-left p{
+    margin-top:10px;
+    color:#717171;
+}
+
+.stats-right{
+    display:grid;
+    grid-template-columns:repeat(2,250px);
+    gap:30px;
+}
+
+.stat{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.stat img{
+    width:48px;
+}
+
+.stat h3{
+    font-size:28px;
+    color:#4D4D4D;
+}
+
+.stat p{
+    color:#717171;
+}
+
+.full-image{
+    width:1200px;
+    max-width:100%;
+    display:block;
+    margin:auto;
+}
